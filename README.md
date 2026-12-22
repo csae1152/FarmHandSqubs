@@ -1,7 +1,7 @@
 Squbs
 ---------------------
 
-1. Running the following standalone scala comand in the console window to enter the demo mode.
+1. Running the following standalone scala comand in the console window to enter the demo.
 
 2. Start the glassfish server at local host using the start comand.
 
